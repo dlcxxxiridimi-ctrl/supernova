@@ -15,7 +15,7 @@ jobs:
 
       - name: Unpack the project
         run: |
-          if [ -f supernova-os.zip ]; then unzip -oq supernova-os.zip; fi
+          unzip -oq "supernova-os (3).zip"
           test -f supernova-os/scripts/build.sh
 
       - name: Free disk space
