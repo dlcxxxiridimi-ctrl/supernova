@@ -52,5 +52,3 @@ jobs:
           name: boot-screenshots
           path: supernova-os/out/screens/
           if-no-files-found: ignore
-concurrency:
-  
