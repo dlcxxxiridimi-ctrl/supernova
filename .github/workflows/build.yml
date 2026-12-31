@@ -27,7 +27,7 @@ jobs:
             apt-get update &&
             apt-get install -y live-build &&
             mkdir /build && cp -a /src/. /build/ &&
-            /build/scripts/build.sh &&
+           sh /build/scripts/build.sh &&
             cp -a /build/out /src/'
 
       - uses: actions/upload-artifact@v4
