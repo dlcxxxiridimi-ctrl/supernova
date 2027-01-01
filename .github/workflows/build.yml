@@ -2,6 +2,9 @@ name: Build SUPERNOVA OS
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['supernova-v*.zip']
 
 permissions:
   contents: read
