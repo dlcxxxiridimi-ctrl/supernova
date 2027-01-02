@@ -7,7 +7,7 @@ on:
     paths: ['supernova-v*.zip']
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -55,3 +55,9 @@ jobs:
           name: boot-screenshots
           path: supernova-os/out/screens/
           if-no-files-found: ignore
+
+      - name: Publish previews
+        if: always() && hashFiles('supernova-os/out/screens/tour.mp4') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: sh supernova-os/scripts/publish-preview.sh
